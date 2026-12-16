@@ -1,23 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta
-    name="description"
-    content="Portfolio & Engineering Case Studies — Full-stack systems, product craft, and measurable impact."
-  />
+  <meta name="description"
+    content="Mamoon Khan — Cloud & DevOps Engineer specializing in AWS, GCP, Terraform, Kubernetes (EKS), Helm, Argo CD, and automated CI/CD pipelines." />
   <meta name="theme-color" content="#E3AE57" />
-  <title>Alex Chen — Senior Full-Stack &amp; Product Engineer</title>
+  <title>Mamoon Khan Portfolio</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
@@ -25,8 +24,8 @@
   <header class="site-header" id="site-header">
     <div class="nav-container">
       <a href="#home" class="brand" aria-label="Home">
-        <span class="brand-mark" id="brand-mark">AC</span>
-        <span class="brand-name" id="brand-name">Alex Chen</span>
+        <span class="brand-mark" id="brand-mark">MK</span>
+        <span class="brand-name" id="brand-name">Mamoon Khan</span>
       </a>
 
       <nav class="nav-desktop" aria-label="Primary navigation">
@@ -42,29 +41,18 @@
 
       <div class="nav-actions">
         <button type="button" class="btn-ghost-sm" id="nav-copy-email" title="Copy email address">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
             <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
           </svg>
           <span>Copy Email</span>
         </button>
-        <a href="resume.html" class="btn-resume">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-            <polyline points="14 2 14 8 20 8"></polyline>
-            <line x1="16" y1="13" x2="8" y2="13"></line>
-            <line x1="16" y1="17" x2="8" y2="17"></line>
-          </svg>
-          <span>Resume</span>
+        <a href="#contact" class="btn-nav-cta">
+          <span>Hire Me</span>
         </a>
-        <button
-          type="button"
-          class="nav-toggle"
-          id="nav-toggle"
-          aria-expanded="false"
-          aria-controls="mobile-drawer"
-          aria-label="Toggle navigation menu"
-        >
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu">
           <span></span>
           <span></span>
           <span></span>
@@ -83,87 +71,103 @@
         <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
       </ul>
       <div class="mobile-drawer-cta">
-        <a href="resume.html" class="btn btn-primary btn-block">Open Printable Resume</a>
+        <a href="#contact" class="btn btn-primary btn-block">Get in Touch</a>
       </div>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- 1. Hero Section (Stimulus 50/50 Asymmetric Split) -->
+    <!-- 1. Hero Section (Clean Editorial Split without Portrait) -->
     <section id="home" class="hero-section">
-      <div class="split-hero">
-        <div class="hero-media-col">
-          <div class="hero-image-frame">
-            <img
-              id="hero-img"
-              src="images/hero-portrait.jpg"
-              alt="Portrait in sunlit engineering studio"
-              class="hero-photo"
-              loading="eager"
-            />
-            <div class="hero-floating-card reveal">
-              <div class="floating-dot" aria-hidden="true"></div>
-              <div>
-                <span class="floating-label">Recruiter Snapshot</span>
-                <strong class="floating-value" id="hero-location">San Francisco, CA · Remote Ready</strong>
-              </div>
-            </div>
+      <div class="hero-shell">
+        <div class="hero-main-col">
+          <div class="availability-pill reveal">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span id="hero-availability">Open to Cloud &amp; DevOps Engineer Roles</span>
+          </div>
+
+          <p class="eyebrow reveal" id="hero-role">Cloud &amp; DevOps Engineer</p>
+
+          <h1 class="hero-title reveal">
+            Hello, I'm <span class="serif-accent" id="hero-name">Mamoon Khan</span> — automating resilient cloud &amp;
+            GitOps platforms.
+          </h1>
+
+          <p class="hero-tagline reveal" id="hero-tagline">
+            Specializing in automated cloud infrastructure provisioning, declarative GitOps continuous delivery,
+            container orchestration, and end-to-end CI/CD pipeline engineering across AWS and Google Cloud Platform
+            (GCP).
+          </p>
+
+          <div class="hero-cta-row reveal">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Cloud Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-quick-links reveal" aria-label="Quick recruiter links">
+            <a id="hero-github" href="https://github.com/Mamoonkhan11" target="_blank" rel="noopener noreferrer"
+              class="quick-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a id="hero-linkedin" href="https://www.linkedin.com/in/mamoonrashid11" target="_blank"
+              rel="noopener noreferrer" class="quick-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <button type="button" class="quick-link quick-link-btn" id="hero-copy-email">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span id="hero-email-text">mamoonrashid5656@gmail.com</span>
+            </button>
           </div>
         </div>
 
-        <div class="hero-content-col">
-          <div class="hero-content-inner">
-            <div class="availability-pill reveal">
-              <span class="status-pulse" aria-hidden="true"></span>
-              <span id="hero-availability">Open to Senior &amp; Staff Roles · 2027</span>
+        <aside class="hero-snapshot-card reveal" aria-label="Recruiter summary">
+          <div class="snapshot-header">
+            <span class="snapshot-badge">Recruiter Snapshot</span>
+            <span class="snapshot-dot" aria-hidden="true"></span>
+          </div>
+
+          <div class="snapshot-grid">
+            <div class="snapshot-row">
+              <span class="snapshot-key">Location</span>
+              <strong class="snapshot-val" id="hero-location">Srinagar, Jammu &amp; Kashmir, India</strong>
             </div>
-
-            <p class="eyebrow reveal" id="hero-role">Senior Full-Stack &amp; Product Engineer</p>
-
-            <h1 class="hero-title reveal">
-              Hello, I'm <span class="serif-accent" id="hero-name">Alex Chen</span> — building resilient web systems that scale.
-            </h1>
-
-            <p class="hero-tagline reveal" id="hero-tagline">
-              Engineering resilient web platforms, low-latency APIs, and intuitive product interfaces that drive measurable business growth.
-            </p>
-
-            <div class="hero-cta-row reveal">
-              <a href="#projects" class="btn btn-primary">
-                <span>View Case Studies</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <line x1="5" y1="12" x2="19" y2="12"></line>
-                  <polyline points="12 5 19 12 12 19"></polyline>
-                </svg>
-              </a>
-              <a href="resume.html" class="btn btn-outline">
-                <span>View / Print Resume</span>
-              </a>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Education &amp; Readiness</span>
+              <strong class="snapshot-val" id="hero-work-auth">B.Sc. IT (2026) · Remote &amp; Relocation Ready</strong>
             </div>
-
-            <div class="hero-quick-links reveal" aria-label="Quick recruiter links">
-              <a id="hero-github" href="https://github.com" target="_blank" rel="noopener noreferrer" class="quick-link">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
-                </svg>
-                <span>GitHub</span>
-              </a>
-              <a id="hero-linkedin" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="quick-link">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-                </svg>
-                <span>LinkedIn</span>
-              </a>
-              <button type="button" class="quick-link quick-link-btn" id="hero-copy-email">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                  <polyline points="22,6 12,13 2,6"></polyline>
-                </svg>
-                <span id="hero-email-text">alex.chen.dev@example.com</span>
-              </button>
+            <div class="snapshot-row">
+              <span class="snapshot-key">Core Focus</span>
+              <strong class="snapshot-val" id="hero-core-focus">Terraform IaC · AWS EKS &amp; Argo CD · Multi-Cloud
+                CI/CD</strong>
             </div>
           </div>
-        </div>
+
+          <div class="snapshot-stack">
+            <span class="snapshot-key">Primary Stack</span>
+            <div class="snapshot-pills" id="hero-stack-pills"></div>
+          </div>
+        </aside>
       </div>
 
       <!-- Impact Metrics Strip -->
@@ -175,17 +179,20 @@
       <div class="section-shell">
         <div class="section-header-row reveal">
           <div>
-            <p class="eyebrow">Selected Work</p>
-            <h2 class="section-heading">Production Case Studies</h2>
+            <p class="eyebrow">Featured Cloud &amp; DevOps Projects</p>
+            <h2 class="section-heading">Architecture &amp; Pipeline Work</h2>
             <p class="section-subcopy">
-              Real systems shipped to production—focused on architecture, latency, conversion, and reliability.
+              End-to-end infrastructure provisioning, GitOps Kubernetes delivery, multi-cloud high availability, and
+              containerized microservice stacks.
             </p>
           </div>
           <div class="filter-bar" role="group" aria-label="Filter projects by domain" id="project-filters">
             <button type="button" class="filter-pill is-active" data-filter="All">All</button>
-            <button type="button" class="filter-pill" data-filter="Systems &amp; Infra">Systems &amp; Infra</button>
-            <button type="button" class="filter-pill" data-filter="AI / ML">AI / ML</button>
-            <button type="button" class="filter-pill" data-filter="Full-Stack">Full-Stack</button>
+            <button type="button" class="filter-pill" data-filter="GitOps &amp; Kubernetes">GitOps &amp;
+              Kubernetes</button>
+            <button type="button" class="filter-pill" data-filter="Cloud Architecture">Cloud Architecture</button>
+            <button type="button" class="filter-pill" data-filter="CI/CD &amp; Containers">CI/CD &amp;
+              Containers</button>
           </div>
         </div>
 
@@ -207,13 +214,8 @@
         </div>
 
         <div class="grid-col-3 photo-panel">
-          <img
-            id="about-img"
-            src="images/workspace-studio.jpg"
-            alt="Minimalist developer workspace"
-            class="cover-photo"
-            loading="lazy"
-          />
+          <img id="about-img" src="images/workspace-studio.jpg" alt="Minimalist developer workspace" class="cover-photo"
+            loading="lazy" />
         </div>
 
         <div class="grid-col-3 bg-amber skills-panel">
@@ -241,21 +243,16 @@
     <section id="experience" class="split-band">
       <div class="split-band-grid">
         <div class="split-photo-col">
-          <img
-            id="experience-img"
-            src="images/workspace-studio.jpg"
-            alt="Engineering collaboration and coding workspace"
-            class="cover-photo"
-            loading="lazy"
-          />
+          <img id="experience-img" src="images/workspace-studio.jpg"
+            alt="Engineering collaboration and coding workspace" class="cover-photo" loading="lazy" />
         </div>
 
         <div class="split-content-col bg-terracotta text-light">
           <div class="split-pad reveal">
-            <p class="eyebrow eyebrow-light">Career Track</p>
-            <h2 class="section-heading text-light">Experience</h2>
+            <p class="eyebrow eyebrow-light">Hands-On Engineering</p>
+            <h2 class="section-heading text-light">DevOps Execution</h2>
             <p class="band-subtext">
-              Quantified engineering impact across platform, commerce, and high-growth product teams.
+              Architectural ownership across Terraform IaC, AWS EKS GitOps, GCP networking, and automated CI/CD.
             </p>
 
             <div class="timeline-list" id="experience-list"></div>
@@ -285,13 +282,8 @@
         </div>
 
         <div class="split-photo-col">
-          <img
-            id="education-img"
-            src="images/hero-portrait.jpg"
-            alt="Focused architectural study environment"
-            class="cover-photo"
-            loading="lazy"
-          />
+          <img id="education-img" src="images/quote-banner.jpg" alt="Minimalist architectural studio interior"
+            class="cover-photo" loading="lazy" />
         </div>
       </div>
     </section>
@@ -303,15 +295,17 @@
       <div class="quote-inner reveal">
         <div class="quote-icon" aria-hidden="true">
           <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+            <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z" />
           </svg>
         </div>
         <blockquote class="quote-text" id="endorsement-quote">
-          "Alex combines rare architectural depth with relentless product intuition."
+          "Solid execution on the automation workflow. Proactive exception handling for idempotent runs—handling
+          duplicate SGs and key pairs—along with dynamic AMI resolution via SSM shows real operational maturity."
         </blockquote>
         <p class="quote-attribution">
-          <strong id="endorsement-author">Elena Rostova</strong>
-          <span id="endorsement-title">VP of Engineering, Vanguard Cloud Systems</span>
+          <strong><a id="endorsement-author" href="https://www.linkedin.com/in/tylerrob1/" target="_blank"
+              rel="noopener noreferrer">Tyler Robinson</a></strong>
+          <span id="endorsement-title">Senior Techincal Product Manager | Lumen Technologies</span>
         </p>
       </div>
     </section>
@@ -331,25 +325,13 @@
               <div class="form-row-2">
                 <div class="field-group">
                   <label for="contact-name" class="field-label">Your Name</label>
-                  <input
-                    id="contact-name"
-                    name="name"
-                    type="text"
-                    class="field-input"
-                    placeholder="Jordan Taylor"
-                    required
-                  />
+                  <input id="contact-name" name="name" type="text" class="field-input" placeholder="Your Name"
+                    required />
                 </div>
                 <div class="field-group">
                   <label for="contact-email" class="field-label">Work Email</label>
-                  <input
-                    id="contact-email"
-                    name="email"
-                    type="email"
-                    class="field-input"
-                    placeholder="jordan@company.com"
-                    required
-                  />
+                  <input id="contact-email" name="email" type="email" class="field-input" placeholder="you@company.com"
+                    required />
                 </div>
               </div>
 
@@ -365,20 +347,15 @@
 
               <div class="field-group">
                 <label for="contact-message" class="field-label">Message</label>
-                <textarea
-                  id="contact-message"
-                  name="message"
-                  rows="4"
-                  class="field-input field-textarea"
-                  placeholder="Share role details, team context, or interview timeline..."
-                  required
-                ></textarea>
+                <textarea id="contact-message" name="message" rows="4" class="field-input field-textarea"
+                  placeholder="Share role details, team context, or interview timeline..." required></textarea>
               </div>
 
               <div class="form-actions">
                 <button type="submit" class="btn-submit" id="contact-submit">
                   <span>Send Message</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <line x1="22" y1="2" x2="11" y2="13"></line>
                     <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
                   </svg>
@@ -390,58 +367,39 @@
         </div>
 
         <div class="grid-col-3 photo-panel">
-          <img
-            id="contact-img"
-            src="images/workspace-studio.jpg"
-            alt="Studio desk ready for collaboration"
-            class="cover-photo"
-            loading="lazy"
-          />
+          <img id="contact-img" src="images/workspace-studio.jpg" alt="Studio desk ready for collaboration"
+            class="cover-photo" loading="lazy" />
         </div>
 
         <div class="grid-col-3 bg-obsidian text-light">
           <div class="panel-pad contact-details-col reveal">
             <div class="detail-block">
-              <span class="detail-eyebrow">Location &amp; Eligibility</span>
-              <h3 class="detail-heading" id="contact-location">San Francisco, CA</h3>
-              <p class="detail-copy" id="contact-auth">Authorized to work without sponsorship</p>
+              <span class="detail-eyebrow">Location &amp; Education</span>
+              <h3 class="detail-heading" id="contact-location">Srinagar, Jammu &amp; Kashmir, India</h3>
+              <p class="detail-copy" id="contact-auth">B.Sc. IT (2026) · Remote &amp; Relocation Ready</p>
             </div>
 
             <div class="detail-block">
               <span class="detail-eyebrow">Direct Channels</span>
               <div class="direct-links">
                 <button type="button" class="direct-link-item" id="contact-copy-email">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
                     <polyline points="22,6 12,13 2,6"></polyline>
                   </svg>
-                  <span id="contact-email-label">alex.chen.dev@example.com</span>
+                  <span id="contact-email-label">mamoonrashid5656@gmail.com</span>
                 </button>
-
-                <a id="contact-phone-link" href="tel:+14155550194" class="direct-link-item">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                  </svg>
-                  <span id="contact-phone-label">+1 (415) 555-0194</span>
-                </a>
-
-                <a href="resume.html" class="direct-link-item highlight-amber">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                    <polyline points="7 10 12 15 17 10"></polyline>
-                    <line x1="12" y1="15" x2="12" y2="3"></line>
-                  </svg>
-                  <span>Download / Print ATS Resume</span>
-                </a>
               </div>
             </div>
 
             <div class="detail-block">
               <span class="detail-eyebrow">Profiles</span>
               <div class="social-row">
-                <a id="contact-github" href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">GitHub</a>
-                <a id="contact-linkedin" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">LinkedIn</a>
-                <a id="contact-x" href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="X / Twitter">X</a>
+                <a id="contact-github" href="https://github.com/Mamoonkhan11" target="_blank" rel="noopener noreferrer"
+                  class="social-pill" aria-label="GitHub">GitHub</a>
+                <a id="contact-linkedin" href="https://www.linkedin.com/in/mamoonrashid11" target="_blank"
+                  rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">LinkedIn</a>
               </div>
             </div>
           </div>
@@ -454,15 +412,16 @@
   <footer class="site-footer">
     <div class="footer-shell">
       <div class="footer-left">
-        <span class="brand-mark brand-mark-sm" id="footer-mark">AC</span>
+        <span class="brand-mark brand-mark-sm" id="footer-mark">MK</span>
         <p class="footer-copy">
-          &copy; <span id="footer-year">2026</span> <span id="footer-name">Alex Chen</span> · Built for speed, clarity, and impact.
+          &copy; <span id="footer-year">2026</span> <span id="footer-name">Mamoon Khan</span> · Cloud &amp; DevOps
+          Engineering.
         </p>
       </div>
       <div class="footer-links">
         <a href="#projects">Work</a>
         <a href="#experience">Experience</a>
-        <a href="resume.html">Resume</a>
+        <a href="#contact">Contact</a>
         <a href="#home">Back to top &uarr;</a>
       </div>
     </div>
@@ -473,11 +432,13 @@
     <div class="modal-card">
       <div class="modal-top">
         <div>
-          <span class="modal-meta" id="modal-meta">Systems &amp; Infra · 2026</span>
+          <span class="modal-meta" id="modal-meta">GitOps &amp; Kubernetes</span>
           <h2 class="modal-title" id="modal-title">Project Title</h2>
+          <p class="modal-subtitle" id="modal-subtitle"></p>
         </div>
         <button type="button" class="modal-close" id="modal-close" aria-label="Close case study">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
           </svg>
@@ -518,4 +479,5 @@
   <script src="portfolio-data.js"></script>
   <script src="app.js"></script>
 </body>
+
 </html>

@@ -79,13 +79,18 @@
     el("brand-mark").textContent = p.brandMark;
     el("brand-name").textContent = p.fullName;
     el("hero-location").textContent = p.location;
+    el("hero-work-auth").textContent = p.workAuth;
+    el("hero-core-focus").textContent = p.coreFocus;
     el("hero-availability").textContent = p.availability;
     el("hero-role").textContent = p.role;
     el("hero-name").textContent = p.fullName;
     el("hero-tagline").textContent = p.tagline;
     el("hero-email-text").textContent = p.email;
+    el("hero-stack-pills").innerHTML = data.skills.tags
+      .slice(0, 8)
+      .map((tag) => `<span class="stack-pill">${escapeHtml(tag)}</span>`)
+      .join("");
 
-    el("hero-img").src = p.images.hero;
     el("about-img").src = p.images.about;
     el("experience-img").src = p.images.experience;
     el("education-img").src = p.images.education;
@@ -98,11 +103,8 @@
     el("contact-location").textContent = p.location;
     el("contact-auth").textContent = p.workAuth;
     el("contact-email-label").textContent = p.email;
-    el("contact-phone-label").textContent = p.phone;
-    el("contact-phone-link").href = `tel:${p.phone.replace(/[^+\d]/g, "")}`;
     el("contact-github").href = p.links.github;
     el("contact-linkedin").href = p.links.linkedin;
-    el("contact-x").href = p.links.x;
 
     el("footer-mark").textContent = p.brandMark;
     el("footer-name").textContent = p.fullName;
@@ -193,9 +195,12 @@
           .map((m) => `<span class="metric-chip">${escapeHtml(m)}</span>`)
           .join("");
         const stackHtml = project.stack
-          .slice(0, 4)
+          .slice(0, 5)
           .map((tech) => `<span class="stack-pill">${escapeHtml(tech)}</span>`)
           .join("");
+        const liveLinkHtml = project.liveUrl
+          ? `<a href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(project.liveLabel || "Registry")}</a>`
+          : "";
 
         return `
         <article class="project-card">
@@ -205,6 +210,7 @@
               ${project.featured ? '<span class="project-featured-tag">Featured</span>' : ""}
             </div>
             <div class="project-visual-headline">${escapeHtml(project.title)}</div>
+            ${project.subtitle ? `<div class="project-visual-sub">${escapeHtml(project.subtitle)}</div>` : ""}
           </div>
 
           <div class="project-body">
@@ -213,12 +219,12 @@
             <div class="stack-pills">${stackHtml}</div>
             <div class="project-actions">
               <button type="button" class="btn-case-study" data-project-id="${escapeHtml(project.id)}">
-                <span>Read Case Study</span>
+                <span>Read Architecture</span>
                 <span aria-hidden="true">&rarr;</span>
               </button>
               <div class="project-ext-links">
-                <a href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer">Live</a>
-                <a href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noopener noreferrer">Code</a>
+                ${liveLinkHtml}
+                <a href="${escapeHtml(project.repoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(project.repoLabel || "GitHub")}</a>
               </div>
             </div>
           </div>
@@ -264,7 +270,11 @@
       .join("");
 
     el("endorsement-quote").textContent = `"${data.endorsement.quote}"`;
-    el("endorsement-author").textContent = data.endorsement.author;
+    const authorEl = el("endorsement-author");
+    authorEl.textContent = data.endorsement.author;
+    if (data.endorsement.authorUrl && authorEl.tagName === "A") {
+      authorEl.href = data.endorsement.authorUrl;
+    }
     el("endorsement-title").textContent = data.endorsement.title;
   }
 
@@ -281,6 +291,7 @@
     lastTrigger = document.activeElement;
     el("modal-meta").textContent = `${project.category} · ${project.year}`;
     el("modal-title").textContent = project.title;
+    el("modal-subtitle").textContent = project.subtitle || "";
     el("modal-metrics").innerHTML = project.metrics
       .map((m) => `<span class="metric-chip">${escapeHtml(m)}</span>`)
       .join("");
@@ -292,8 +303,17 @@
     el("modal-stack").innerHTML = project.stack
       .map((tech) => `<span class="stack-pill">${escapeHtml(tech)}</span>`)
       .join("");
-    el("modal-live").href = project.liveUrl;
-    el("modal-repo").href = project.repoUrl;
+    const modalLive = el("modal-live");
+    if (project.liveUrl) {
+      modalLive.href = project.liveUrl;
+      modalLive.textContent = project.liveLabel || "Live Registry";
+      modalLive.hidden = false;
+    } else {
+      modalLive.hidden = true;
+    }
+    const modalRepo = el("modal-repo");
+    modalRepo.href = project.repoUrl;
+    modalRepo.textContent = project.repoLabel || "GitHub";
 
     const modal = el("case-modal");
     modal.hidden = false;
